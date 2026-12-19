@@ -62,3 +62,7 @@ I’m currently a senior studying mathematics and computer science at Barnard Co
 <p align="center">— Alan Turing</p>
 
 <p align="center"><i>⭐️ From <a href="https://github.com/claryssayuanwie">claryssayuanwie</a></i></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=claryssayuanwie&amp;color=2D45AE&amp;style=flat&amp;label=Profile+views" alt="Profile views" />
+</p>
