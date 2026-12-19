@@ -6,11 +6,12 @@
 
 ### 🚀 About Me
 
-AI researcher, developer, and designer based in NYC 🍎   
-Currently a senior studying math + CS. My research interests include AI reasoning, model evaluation, applied AI, and human–AI interaction.
+AI researcher, developer, and designer based in NYC 🍎
 
-🔭 &nbsp;I'm currently working on **my senior thesis on the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs and run inference with vLLM on Columbia University's GPU clusters.**  
-⚡ &nbsp;Fun fact: **I started college full-time at 15!**
+🎓 **Currently:** A senior studying math + CS.  
+🔭 **Working on:** My senior thesis on the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs and run inference with vLLM on Columbia University’s GPU clusters.  
+🔬 **Research interests:** AI reasoning, model evaluation, applied AI, and human–AI interaction.  
+⚡ **Fun fact:** I started college full-time at 15!
 
 ### 🛠️ Tech Stack
 
@@ -62,5 +63,5 @@ Currently a senior studying math + CS. My research interests include AI reasonin
   <i>“A man provided with paper, pencil, and rubber, and subject to strict discipline, is in effect a universal machine.”</i>
 </p>
 <p align="center">— Alan Turing</p>
----
+
 <p align="center"><i>⭐️ From <a href="https://github.com/claryssayuanwie">claryssayuanwie</a></i></p>
