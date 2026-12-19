@@ -1,42 +1,76 @@
-<h1 align="center">Hi, I'm Claryssa! 👋</h1>
-<p align="center"><em>A curious AI researcher, developer, and designer based in NYC 🍎</em></p>
 <p align="center">
-  <a href="https://claryssa.studio">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.claryssa.studio/static/files/claryssa_cv.pdf">Academic CV</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/claryssa-yuanwie">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:cat2225@columbia.edu">Email</a>
+  <a href="https://github.com/claryssayuanwie">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=634&text=Hi%2C%20I'm%20Claryssa!" alt="Hi, I&#39;m Claryssa!" />
+  </a>
 </p>
 
-### A little about me
+### 🚀 About Me
 
-🎓 Studying Computer Science and Mathematics at Barnard College.
+AI researcher, developer, and designer based in NYC 🍎   
+Currently a senior studying math + CS. My research interests include AI reasoning, model evaluation, applied AI, and human–AI interaction.
 
-🔭 Working on my senior thesis, *Large Language Models as Screeners: Viability for Systematic Literature Reviews in Social Sciences*.
+🔭 &nbsp;I'm currently working on **my senior thesis on the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs and run inference with vLLM on Columbia University's GPU clusters.**  
+⚡ &nbsp;Fun fact: **I started college full-time at 15!**
 
-🖥️ I benchmark open-weight and proprietary LLMs and run open-weight model inference with **vLLM** on Columbia University's GPU clusters.
+### 🛠️ Tech Stack
 
-🔬 My research interests include AI reasoning, model evaluation, applied AI, and human–AI interaction.
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
+</p>
 
-⚡ Fun fact: I started college full-time at 15!
+### 🔗 Let's Connect!
 
-### Languages & tools
+<p align="left">
+  <a href="https://claryssa.studio"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/claryssa-yuanwie"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:cat2225@columbia.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://codeforces.com/profile/cat2225"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://x.com/iamclaryssa"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/claryya"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-**Programming** &nbsp; Python · C · C++ · JavaScript
+### 📊 GitHub Stats
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="30" height="30" />
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=claryssayuanwie&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="Contribution graph" />
+</p>
 
-**AI & research** &nbsp; TensorFlow · Keras · pandas · scikit-learn · OpenCV · vLLM
+<p align="center">
+  <img width="55%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=claryssayuanwie&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
+</p>
 
-<img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" title="TensorFlow" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="30" height="30" /> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" title="scikit-learn" width="30" height="30" /> &nbsp; <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" title="OpenCV" width="30" height="30" />
+---
 
-**Computing & development** &nbsp; Linux · Git · SSH · tmux · HPC
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="30" height="30" /> &nbsp; <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="30" height="30" />
-
-**Web & design** &nbsp; React · Svelte · HTML · CSS · Bootstrap · Node.js · Express · Flask · PostgreSQL · Firebase · Figma
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" title="React" width="30" height="30" /> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="Svelte" title="Svelte" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML" title="HTML" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" title="CSS" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" title="Bootstrap" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" title="Node.js" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" title="Express" width="30" height="30" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" title="PostgreSQL" width="30" height="30" /> &nbsp; <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" title="Firebase" width="30" height="30" /> &nbsp; <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" title="Figma" width="30" height="30" />
-
-### Elsewhere
-
-[Codeforces](https://codeforces.com/profile/cat2225) &nbsp;·&nbsp; [LeetCode](https://www.leetcode.com/claryssayuanwie) &nbsp;·&nbsp; [X / Twitter](https://twitter.com/iamclaryssa)
+<p align="center">
+  <i>“A man provided with paper, pencil, and rubber, and subject to strict discipline, is in effect a universal machine.”</i>
+</p>
+<p align="center">— Alan Turing</p>
+---
+<p align="center"><i>⭐️ From <a href="https://github.com/claryssayuanwie">claryssayuanwie</a></i></p>
