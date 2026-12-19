@@ -6,7 +6,7 @@
 
 ### 🚀 About Me
 
-I’m a senior studying mathematics and computer science. My research interests include AI reasoning, model evaluation, applied AI, and human–AI interaction. My senior thesis investigates the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs, running the former with vLLM on Columbia University’s GPU clusters.
+I’m currently a senior studying mathematics and computer science at Barnard College, Columbia University 🗽 I’m particularly interested in AI reasoning, model evaluation, applied AI, and human-AI interaction. For my senior thesis, I’m investigating the viability of LLMs as screeners for systematic literature reviews in the social sciences, benchmarking open-weight and proprietary LLMs and running inference with vLLM on Columbia University’s GPU clusters.
 
 ⚡ **Fun fact:** I started college full-time at 15!
 
