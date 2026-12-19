@@ -55,14 +55,11 @@ Currently a senior studying math + CS. My research interests include AI reasonin
   <a href="https://x.com/iamclaryssa"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/claryya"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-### 📊 GitHub Activity
+
+### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=claryssayuanwie&bg_color=00000000&color=64748b&line=57965c&point=57965c&area=true&area_color=57965c&hide_border=true&hide_title=true&height=200" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img width="320" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=claryssayuanwie&layout=compact&title_color=57965c&text_color=64748b&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=claryssayuanwie&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ---
