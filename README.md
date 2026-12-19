@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **cat2225@columbia.edu**
 
-- 📄 More about my experience: [Academic CV](https://www.claryssa.studio/static/files/claryssa_cv.pdf)
+- 📄 More about my experience: [CV](https://www.claryssa.studio/static/files/claryssa_cv.pdf)
 
 - ⚡ Fun fact: **I started college full-time at 15!**
 
