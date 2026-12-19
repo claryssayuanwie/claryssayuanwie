@@ -6,11 +6,8 @@
 
 ### 🚀 About Me
 
-AI researcher, developer, and designer based in NYC 🍎
+I’m a senior studying mathematics and computer science. My research interests include AI reasoning, model evaluation, applied AI, and human–AI interaction. My senior thesis investigates the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs, running the former with vLLM on Columbia University’s GPU clusters.
 
-🎓 **Currently:** A senior studying math + CS.  
-🔭 **Working on:** My senior thesis on the viability of LLMs as screeners for systematic literature reviews in the social sciences. I benchmark open-weight and proprietary LLMs and run inference with vLLM on Columbia University’s GPU clusters.  
-🔬 **Research interests:** AI reasoning, model evaluation, applied AI, and human–AI interaction.  
 ⚡ **Fun fact:** I started college full-time at 15!
 
 ### 🛠️ Tech Stack
